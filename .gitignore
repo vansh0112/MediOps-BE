@@ -9,15 +9,16 @@ wheels/
 
 # Virtual environments
 .venv/
+temp_auto_push.bat
 
 # Environment variables
-.env
-.env.development
-.env.staging
-.env.production
 
 # Misc
 *.ipynb
 
 # Reports
-evals/reports/
+evals/reports/.gitignore
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules

@@ -64,6 +64,8 @@ if __name__ == "__main__":
     import uvicorn
     import os
     
+import utils.transport
+import utils.session
     # Get port from environment variable (Render provides this)
     port = int(os.getenv("PORT", 8000))
     

@@ -24,6 +24,8 @@ from app.core.config import settings
 from app.core.logging import logger
 from evals.evaluator import Evaluator
 
+import utils.transport
+import utils.session
 # Default configuration
 DEFAULT_CONFIG = {
     "generate_report": True,
